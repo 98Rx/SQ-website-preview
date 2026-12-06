@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101210">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Saqer AlSaqer — pharmacist and healthcare marketer based in Jeddah, Saudi Arabia.">
+  <meta property="og:title" content="Saqer AlSaqer — Portfolio Preview">
+  <meta property="og:description" content="A preview of Saqer AlSaqer's professional portfolio. Not the live website.">
+  <title>Saqer AlSaqer — Portfolio Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101210;
+      --surface: #171a17;
+      --surface-soft: #1b1f1b;
+      --ink: #f1f0e8;
+      --muted: #a9aba1;
+      --dim: #777b72;
+      --line: rgba(230, 232, 218, .15);
+      --accent: #c4d0b5;
+      --accent-ink: #182016;
+      --warning: #e2bd81;
+      --font-sans: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+      --font-serif: "Instrument Serif", Georgia, serif;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 36px; background: var(--bg); }
+    body { margin: 0; color: var(--ink); background: var(--bg); font-family: var(--font-sans); font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--accent); }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+    ::selection { color: var(--accent-ink); background: var(--accent); }
+    .preview-strip { position: relative; z-index: 5; padding: 8px 18px; text-align: center; color: #f3e6d1; background: #30271c; border-bottom: 1px solid rgba(226,189,129,.26); font-size: 10px; line-height: 1.4; letter-spacing: .14em; text-transform: uppercase; }
+    .topbar { width: min(var(--max), calc(100% - 52px)); margin: 0 auto; height: 78px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    .wordmark { display: inline-flex; gap: 10px; align-items: center; font-weight: 600; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+    .wordmark-mark { display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 50%; color: var(--accent); font-family: var(--font-serif); font-size: 18px; letter-spacing: 0; }
+    .top-meta { display: flex; align-items: center; gap: 18px; color: var(--muted); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+    .top-meta .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); display: inline-block; margin-right: 8px; vertical-align: middle; }
+    main { overflow: clip; }
+    .hero { position: relative; min-height: min(810px, calc(100svh - 112px)); display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 100px 26px 140px; isolation: isolate; }
+    .hero::before, .hero::after { content: ""; position: absolute; z-index: -1; pointer-events: none; }
+    .hero::before { inset: 0; opacity: .47; background-image: linear-gradient(rgba(230,232,218,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(230,232,218,.035) 1px, transparent 1px); background-size: 56px 56px; mask-image: linear-gradient(to bottom, transparent 0%, #000 18%, #000 75%, transparent 100%); }
+    .hero::after { width: min(720px, 88vw); aspect-ratio: 1; top: 50%; left: 50%; translate: -50% -49%; border: 1px solid rgba(196,208,181,.09); border-radius: 50%; box-shadow: 0 0 0 54px rgba(196,208,181,.018), 0 0 0 108px rgba(196,208,181,.012); }
+    .eyebrow, .section-kicker { margin: 0; color: var(--accent); font-size: 10px; font-weight: 600; letter-spacing: .21em; line-height: 1.5; text-transform: uppercase; }
+    h1 { margin: 26px 0 18px; max-width: 100%; font-family: var(--font-serif); font-size: clamp(68px, 11.8vw, 164px); font-weight: 400; letter-spacing: -.035em; line-height: .87; white-space: nowrap; }
+    h1 .last { color: var(--accent); font-style: italic; }
+    .hero-copy { max-width: 530px; margin: 13px auto 0; color: #c4c6bc; font-size: clamp(15px, 1.6vw, 18px); line-height: 1.7; text-wrap: pretty; }
+    .hero-actions { display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 31px; }
+    .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 13px; padding: 0 20px; border: 1px solid var(--line); border-radius: 3px; font-size: 12px; font-weight: 600; letter-spacing: .035em; transition: border-color .2s, background .2s, color .2s; }
+    .button.primary { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+    .button.primary:hover { background: #d5dfca; border-color: #d5dfca; color: var(--accent-ink); }
+    .button.secondary:hover { border-color: var(--accent); }
+    .button .arrow { font-size: 16px; line-height: 1; }
+    .hero-foot { position: absolute; left: 26px; right: 26px; bottom: 34px; max-width: var(--max); margin: 0 auto; display: flex; justify-content: space-between; color: var(--dim); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+    .hero-foot span:last-child { color: var(--muted); }
+    .section { width: min(var(--max), calc(100% - 52px)); margin: 0 auto; padding: 112px 0; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
+    .section-head { display: grid; grid-template-columns: 150px 1fr; gap: 28px; align-items: start; margin-bottom: 58px; }
+    .section-kicker { padding-top: 13px; color: var(--muted); }
+    h2 { max-width: 800px; margin: 0; font-family: var(--font-serif); font-size: clamp(42px, 7vw, 82px); font-weight: 400; letter-spacing: -.02em; line-height: .98; text-wrap: balance; }
+    h2 em { color: var(--accent); font-weight: 400; }
+    .project { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 36px; align-items: end; padding: 34px 0 30px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .project-kicker { margin: 0 0 13px; color: var(--muted); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; }
+    .project h3 { margin: 0; font-family: var(--font-serif); font-size: clamp(34px, 4.4vw, 54px); font-weight: 400; line-height: 1.05; }
+    .project p:not(.project-kicker) { max-width: 580px; margin: 12px 0 0; color: var(--muted); font-size: 14px; }
+    .project-link { min-height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 0 15px; border: 1px solid var(--line); color: var(--ink); font-size: 11px; font-weight: 600; white-space: nowrap; }
+    .project-link:hover { border-color: var(--accent); color: var(--accent); }
+    .timeline { list-style: none; margin: 0; padding: 0; }
+    .timeline li { display: grid; grid-template-columns: 168px minmax(0,1fr); gap: 28px; padding: 25px 0 27px; border-top: 1px solid var(--line); }
+    .timeline li:last-child { border-bottom: 1px solid var(--line); }
+    .date { padding-top: 5px; color: var(--muted); font-size: 11px; letter-spacing: .035em; }
+    .entry-title { margin: 0; font-size: 17px; font-weight: 600; line-height: 1.45; }
+    .entry-org { margin: 3px 0 0; color: var(--accent); font-size: 13px; }
+    .entry-copy { max-width: 700px; margin: 10px 0 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .review-flag { display: inline-block; margin: 9px 0 0; padding: 3px 7px; border: 1px solid rgba(226,189,129,.4); color: var(--warning); font-size: 9px; line-height: 1.5; letter-spacing: .06em; text-transform: uppercase; }
+    .subhead { margin: 56px 0 17px; color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+    .training { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 38px; border-top: 1px solid var(--line); }
+    .training-item { display: grid; grid-template-columns: 94px 1fr; gap: 14px; padding: 15px 0; border-bottom: 1px solid var(--line); }
+    .training-item time { color: var(--muted); font-size: 11px; }
+    .training-item span { font-size: 13px; }
+    .about-grid { display: grid; grid-template-columns: .88fr 1.12fr; gap: clamp(42px, 8vw, 112px); align-items: start; }
+    .about-copy { max-width: 570px; color: #c4c6bc; font-size: 16px; line-height: 1.9; }
+    .about-copy p { margin: 0 0 18px; }
+    .facts { margin: 0; border-top: 1px solid var(--line); }
+    .fact { display: grid; grid-template-columns: 110px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .fact dt { color: var(--muted); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+    .fact dd { margin: 0; color: var(--ink); font-size: 13px; }
+    .education { margin-top: 66px; }
+    .education-row { display: grid; grid-template-columns: 168px minmax(0,1fr); gap: 28px; padding: 23px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .credentials { margin-top: 66px; }
+    .credential-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); column-gap: 48px; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+    .credential-list li { padding: 17px 0 18px; border-bottom: 1px solid var(--line); }
+    .credential-year { display: block; margin-bottom: 4px; color: var(--muted); font-size: 10px; letter-spacing: .09em; }
+    .credential-name { display: block; font-size: 13px; font-weight: 600; line-height: 1.5; }
+    .credential-source { display: block; margin-top: 2px; color: var(--muted); font-size: 11px; }
+    .contact-grid { display: grid; grid-template-columns: 1fr .8fr; gap: 64px; }
+    .contact-copy { max-width: 550px; margin: 0; color: var(--muted); font-size: 15px; }
+    .contact-links { margin-top: 25px; border-top: 1px solid var(--line); }
+    .contact-link { min-height: 54px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--line); font-size: 13px; }
+    .contact-link .kind { color: var(--muted); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+    .contact-link .value { margin-left: auto; overflow-wrap: anywhere; }
+    .resume-box { padding: 24px; border: 1px solid var(--line); background: var(--surface); }
+    .resume-box h3 { margin: 0 0 16px; font-family: var(--font-serif); font-size: 30px; font-weight: 400; }
+    .resume-box a { display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-top: 1px solid var(--line); font-size: 12px; }
+    .resume-box small { display: block; margin-top: 2px; color: var(--muted); font-size: 10px; }
+    .resume-box .out { color: var(--accent); }
+    footer { width: min(var(--max), calc(100% - 52px)); margin: 0 auto; padding: 28px 0 116px; display: flex; justify-content: space-between; gap: 16px; color: var(--dim); font-size: 10px; letter-spacing: .06em; }
+    .dock { position: fixed; z-index: 20; left: 50%; bottom: max(18px, env(safe-area-inset-bottom)); translate: -50% 0; display: flex; align-items: stretch; gap: 2px; max-width: calc(100vw - 24px); padding: 5px; border: 1px solid rgba(235,237,225,.2); border-radius: 5px; background: rgba(20,23,20,.96); box-shadow: 0 10px 40px rgba(0,0,0,.36); backdrop-filter: blur(10px); }
+    .dock a { min-width: 76px; min-height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 3px 7px; border-radius: 3px; color: var(--muted); font-size: 10px; line-height: 1.2; transition: color .16s, background .16s; }
+    .dock .dock-n { color: var(--dim); font-size: 8px; letter-spacing: .1em; }
+    .dock a:hover, .dock a[aria-current="location"] { color: var(--ink); background: rgba(196,208,181,.1); }
+    .dock a[aria-current="location"] .dock-n { color: var(--accent); }
+    @media (min-width: 1500px) { .hero { min-height: min(900px, calc(100svh - 112px)); } }
+    @media (max-width: 760px) {
+      .topbar, .section, footer { width: calc(100% - 36px); }
+      .topbar { height: 66px; }
+      .hero { min-height: min(760px, calc(100svh - 100px)); padding: 100px 18px 128px; }
+      h1 { font-size: clamp(70px, 13vw, 104px); }
+      .section { padding: 82px 0; }
+      .section-head { grid-template-columns: 1fr; gap: 14px; margin-bottom: 38px; }
+      .section-kicker { padding: 0; }
+      .about-grid { grid-template-columns: 1fr; gap: 35px; }
+      .contact-grid { grid-template-columns: 1fr; gap: 30px; }
+    }
+    @media (max-width: 520px) {
+      .preview-strip { padding: 9px 13px; font-size: 9px; letter-spacing: .1em; }
+      .topbar, .section, footer { width: calc(100% - 32px); }
+      .topbar { height: 60px; }
+      .wordmark { font-size: 10px; }
+      .wordmark-mark { width: 29px; height: 29px; }
+      .top-meta { gap: 0; font-size: 9px; }
+      .top-meta .loc { display: none; }
+      .hero { min-height: min(690px, calc(100svh - 92px)); padding: 90px 16px 120px; }
+      .hero::before { background-size: 42px 42px; }
+      .eyebrow { font-size: 9px; letter-spacing: .16em; }
+      h1 { display: flex; flex-direction: column; gap: 0; margin: 25px 0 18px; font-size: clamp(68px, 18vw, 88px); line-height: .83; white-space: normal; }
+      .hero-copy { max-width: 350px; font-size: 15px; }
+      .hero-actions { gap: 8px; margin-top: 25px; }
+      .button { min-height: 46px; padding: 0 14px; font-size: 11px; }
+      .hero-foot { left: 16px; right: 16px; bottom: 27px; font-size: 8px; letter-spacing: .08em; }
+      .section { padding: 68px 0; }
+      h2 { font-size: clamp(42px, 12vw, 58px); }
+      .project { grid-template-columns: 1fr; gap: 20px; padding: 25px 0; }
+      .project-link { justify-self: start; min-height: 46px; }
+      .timeline li, .education-row { grid-template-columns: 1fr; gap: 7px; padding: 21px 0; }
+      .date { padding: 0; }
+      .entry-title { font-size: 16px; }
+      .training { grid-template-columns: 1fr; }
+      .training-item { grid-template-columns: 84px 1fr; }
+      .fact { grid-template-columns: 95px 1fr; }
+      .credential-list { grid-template-columns: 1fr; }
+      .resume-box { padding: 19px; }
+      footer { padding-bottom: 106px; font-size: 9px; }
+      .dock { width: calc(100vw - 20px); justify-content: space-between; gap: 0; padding: 4px; bottom: max(10px, env(safe-area-inset-bottom)); }
+      .dock a { flex: 1 1 0; min-width: 0; min-height: 47px; padding: 3px 2px; font-size: 9px; }
+      .dock .dock-n { font-size: 7px; }
+    }
+    @media (max-width: 350px) {
+      .hero { padding-inline: 12px; }
+      h1 { font-size: 65px; }
+      .dock a { font-size: 8px; }
+      .hero-foot { font-size: 7px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-strip" role="status">Design preview · Separate from saqeralsaqer.sa · Not the live website</div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Saqer AlSaqer, home"><span class="wordmark-mark" aria-hidden="true">S</span><span>Saqer AlSaqer</span></a>
+    <div class="top-meta"><span><i class="dot" aria-hidden="true"></i>Portfolio preview</span><span class="loc">&nbsp; / &nbsp; Jeddah, Saudi Arabia</span></div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <p class="eyebrow">PharmD &nbsp;·&nbsp; PMP® &nbsp;·&nbsp; Jeddah, Saudi Arabia</p>
+      <h1 id="hero-title"><span>Saqer</span> <span class="last">AlSaqer</span></h1>
+      <p class="hero-copy">A career shaped by pharmacy, healthcare commercial work, and digital marketing — with a focus on thoughtful communication and meaningful relationships.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#contact">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="button secondary" href="https://drive.google.com/file/d/1BQjcLKPRo2oyf1i80rdcVaJYr42a_D3h/view?usp=sharing" target="_blank" rel="noopener noreferrer">View CV <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-foot"><span>Healthcare &nbsp;·&nbsp; Commercial &nbsp;·&nbsp; Digital</span><span>01 / 05</span></div>
+    </section>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-head"><p class="section-kicker">01 / Selected work</p><h2 id="projects-title">A practical <em>reference.</em></h2></div>
+      <article class="project">
+        <div><p class="project-kicker">Independent project · Live</p><h3>Cards SA Online</h3><p>A Saudi bank-card reference, built to make card information easier to browse.</p></div>
+        <a class="project-link" href="https://cards-sa.online/" target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-head"><p class="section-kicker">02 / Experience</p><h2 id="experience-title">A path across <em>healthcare & business.</em></h2></div>
+      <ol class="timeline">
+        <li>
+          <div class="date">Status to confirm</div>
+          <div><h3 class="entry-title">Marketing Specialist</h3><p class="entry-org">Baxter (Vantive)</p><p class="entry-copy">The current portfolio describes responsibility for the Peritoneal Dialysis portfolio across MOH and government hospitals.</p><span class="review-flag">Current status differs across sources</span></div>
+        </li>
+        <li>
+          <div class="date">May 2025 — May 2026*</div>
+          <div><h3 class="entry-title">Medical Sales Representative</h3><p class="entry-org">Amarox KSA · Pharmaceutical company</p><p class="entry-copy">Pharmaceutical sales and healthcare-professional relationships across the region.</p><span class="review-flag">End date / current status to confirm</span></div>
+        </li>
+        <li>
+          <div class="date">Oct 2024 — Mar 2025</div>
+          <div><h3 class="entry-title">Account Manager</h3><p class="entry-org">Narrative · Pharmaceutical marketing agency</p><p class="entry-copy">Managed pharmaceutical client accounts and developed marketing strategies for the Saudi healthcare market.</p></div>
+        </li>
+        <li>
+          <div class="date">Jul 2018 — Oct 2024</div>
+          <div><h3 class="entry-title">Online Marketing Manager</h3><p class="entry-org">Octopus KSA Group · Marketing agency</p><p class="entry-copy">Led digital marketing operations, campaigns, and brand strategy.</p></div>
+        </li>
+        <li>
+          <div class="date">Dec 2020 — Present</div>
+          <div><h3 class="entry-title">Freelancer</h3><p class="entry-org">Independent · Design, development & apps</p><p class="entry-copy">Designing and developing websites and applications for clients across industries.</p></div>
+        </li>
+        <li>
+          <div class="date">Aug — Oct 2022 · Contract</div>
+          <div><h3 class="entry-title">Regional Marketing Manager</h3><p class="entry-org">Alemtiaz Co.</p></div>
+        </li>
+        <li>
+          <div class="date">Mar — Apr 2022 · Contract</div>
+          <div><h3 class="entry-title">Assistant Marketing Manager</h3><p class="entry-org">Hisense Mobile Group</p></div>
+        </li>
+      </ol>
+      <h3 class="subhead">Training & internships</h3>
+      <div class="training" aria-label="Training and internships">
+        <div class="training-item"><time datetime="2024-04">Apr 2024</time><span>Internship Year Training · Novo Nordisk</span></div>
+        <div class="training-item"><time datetime="2024-02">Feb 2024</time><span>Internship Year Training · Tamer HealthCare Group</span></div>
+        <div class="training-item"><time datetime="2019-06">Jun 2019</time><span>Summer Training · Al-Nahdi Medical Co.</span></div>
+        <div class="training-item"><time datetime="2018-07">Jul 2018</time><span>Summer Training · SAJA Pharmaceuticals</span></div>
+      </div>
+    </section>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-head"><p class="section-kicker">03 / About</p><h2 id="about-title">Healthcare, with a <em>business perspective.</em></h2></div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>I’m a pharmacist by training, with experience spanning digital marketing, business development, and healthcare commercial roles.</p>
+          <p>I value responsible work, honest communication, and building genuine relationships. My background brings clinical context and a business perspective to the way I approach healthcare communication.</p>
+          <p>Based in Jeddah, Saudi Arabia. Interested in the ways healthcare and technology are evolving across the region.</p>
+        </div>
+        <dl class="facts">
+          <div class="fact"><dt>Location</dt><dd>Jeddah, Saudi Arabia</dd></div>
+          <div class="fact"><dt>Languages</dt><dd>Arabic & English</dd></div>
+          <div class="fact"><dt>Focus</dt><dd>Healthcare · Marketing · Commercial</dd></div>
+          <div class="fact"><dt>Open to</dt><dd>Collaborations & new opportunities</dd></div>
+        </dl>
+      </div>
+      <div class="education">
+        <h3 class="subhead">Education</h3>
+        <div class="education-row"><div class="date">2017 — 2024*</div><div><h3 class="entry-title">PharmD</h3><p class="entry-org">College of Pharmacy · King Abdulaziz University</p><span class="review-flag">Official award title and dates to confirm</span></div></div>
+      </div>
+      <div class="credentials">
+        <h3 class="subhead">Certificates & recognition</h3>
+        <ul class="credential-list">
+          <li><span class="credential-year">2026</span><span class="credential-name">Project Management Professional (PMP)®</span><span class="credential-source">Professional certificate · listed on source portfolio</span></li>
+          <li><span class="credential-year">2024</span><span class="credential-name">Google Digital Marketing & E-commerce</span><span class="credential-source">Google</span></li>
+          <li><span class="credential-year">2024</span><span class="credential-name">Inbound Marketing Certification</span><span class="credential-source">HubSpot</span></li>
+          <li><span class="credential-year">2024</span><span class="credential-name">McKinsey Forward Program</span><span class="credential-source">McKinsey & Company</span></li>
+          <li><span class="credential-year">2023</span><span class="credential-name">Global Leaders Organization</span><span class="credential-source">Membership</span></li>
+          <li><span class="credential-year">2018</span><span class="credential-name">Founding Pharmacist Volunteer</span><span class="credential-source">The Healer Team · Founder</span></li>
+        </ul>
+        <p class="entry-copy">These listings are carried forward from the existing portfolio; verification links were not present in the source.</p>
+      </div>
+    </section>
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="section-head"><p class="section-kicker">04 / Contact</p><h2 id="contact-title">Let’s <em>connect.</em></h2></div>
+      <div class="contact-grid">
+        <div><p class="contact-copy">Open to conversations about a project, an opportunity, or a thoughtful hello.</p>
+          <div class="contact-links">
+            <a class="contact-link" href="mailto:iSqqqr@gmail.com"><span class="kind">Email</span><span class="value">iSqqqr@gmail.com</span><span aria-hidden="true">↗</span></a>
+            <a class="contact-link" href="tel:+966559010066"><span class="kind">Phone</span><span class="value">+966 55 90 100 66</span><span aria-hidden="true">↗</span></a>
+            <a class="contact-link" href="https://www.linkedin.com/in/saqeralsaqer/" target="_blank" rel="noopener noreferrer"><span class="kind">LinkedIn</span><span class="value">Saqer AlSaqer</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="resume-box" aria-label="Curriculum vitae downloads"><h3>Résumé</h3>
+          <a href="https://drive.google.com/file/d/1BQjcLKPRo2oyf1i80rdcVaJYr42a_D3h/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span>General CV<small>Saqer Alghamdi CV .pdf</small></span><span class="out" aria-hidden="true">↗</span></a>
+          <a href="https://drive.google.com/file/d/15duuHi5yCQLx3Lce_U-V19NsAjvp59-O/view?usp=sharing" target="_blank" rel="noopener noreferrer"><span>2026 CV<small>Product Specialist & Medical Representative roles</small></span><span class="out" aria-hidden="true">↗</span></a>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer><span>© <span id="year">2026</span> Saqer AlSaqer</span><span>Design preview · Production site unchanged</span></footer>
+  <nav class="dock" aria-label="Section navigation">
+    <a href="#home" aria-current="location"><span class="dock-n">01</span>Home</a>
+    <a href="#experience"><span class="dock-n">02</span>Experience</a>
+    <a href="#projects"><span class="dock-n">03</span>Projects</a>
+    <a href="#about"><span class="dock-n">04</span>About</a>
+    <a href="#contact"><span class="dock-n">05</span>Contact</a>
+  </nav>
+  <script>
+    (() => {
+      const year = document.getElementById('year');
+      if (year) year.textContent = String(new Date().getFullYear());
+      const links = [...document.querySelectorAll('.dock a')];
+      const sections = links.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => {
+          const visible = entries.filter(entry => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+          if (!visible) return;
+          links.forEach(link => {
+            if (link.getAttribute('href') === `#${visible.target.id}`) link.setAttribute('aria-current', 'location');
+            else link.removeAttribute('aria-current');
+          });
+        }, { rootMargin: '-20% 0px -60% 0px', threshold: [0, .2, .5, .8] });
+        sections.forEach(section => observer.observe(section));
+      }
+    })();
+  </script>
+</body>
+</html>
