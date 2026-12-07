@@ -172,6 +172,44 @@
       .dock a { font-size: 8px; }
       .hero-foot { font-size: 7px; }
     }
+    /* Reference-led centered hero with teal grid and floating navigation. */
+    .preview-strip, .topbar { display:none; }
+    html, body { min-height:100%; background:var(--bg); }
+    body { background:radial-gradient(ellipse 43% 38% at 5% 7%,rgba(0,117,122,.34),transparent 75%),radial-gradient(ellipse 35% 31% at 98% 90%,rgba(0,91,98,.31),transparent 75%),#050708; }
+    :root[data-theme="light"] body { background:radial-gradient(ellipse 43% 38% at 5% 7%,rgba(60,174,176,.22),transparent 75%),radial-gradient(ellipse 35% 31% at 98% 90%,rgba(60,174,176,.16),transparent 75%),#f4f5f1; }
+    main { min-height:100svh; }
+    .hero { min-height:100svh; padding:80px 22px 125px; }
+    .hero::before { opacity:.56; background-image:linear-gradient(rgba(205,225,225,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(205,225,225,.045) 1px,transparent 1px); background-size:58px 58px; mask-image:none; }
+    .hero::after { display:none; }
+    .eyebrow { color:#dedfe0; font-size:12px; letter-spacing:.25em; }
+    h1 { margin:27px 0 19px; color:#f6f4f0; font-family:var(--font-serif); font-size:clamp(72px,12vw,132px); letter-spacing:-.025em; line-height:.95; white-space:nowrap; }
+    h1 .last { color:inherit; font-style:normal; }
+    .hero-copy { max-width:none; margin-top:17px; color:#b8b9bc; font-size:clamp(17px,2vw,25px); line-height:1.4; letter-spacing:.015em; }
+    :root[data-theme="light"] h1 { color:#171b1c; }
+    :root[data-theme="light"] .eyebrow { color:#353c3d; }
+    :root[data-theme="light"] .hero-copy { color:#535b5d; }
+    .hero-actions, .hero-foot { display:none; }
+    .dock { left:50%; bottom:max(38px,env(safe-area-inset-bottom)); translate:-50% 0; width:max-content; max-width:calc(100vw - 28px); padding:7px 9px; gap:5px; border:1px solid rgba(220,225,225,.15); border-radius:999px; background:rgba(5,7,8,.78); box-shadow:0 14px 48px rgba(0,0,0,.44); backdrop-filter:blur(14px); }
+    :root[data-theme="light"] .dock { background:rgba(255,255,255,.88); border-color:rgba(25,35,35,.18); }
+    .dock a { min-width:94px; min-height:48px; flex-direction:row; gap:8px; padding:0 13px; border-radius:999px; color:#d6d8d8; font-size:12px; }
+    :root[data-theme="light"] .dock a { color:#303738; }
+    .dock .nav-icon { font-size:17px; line-height:1; }
+    .dock .dock-n { display:none; }
+    .dock a:hover, .dock a[aria-current="location"] { color:#17191a; background:#f4e5ce; }
+    .dock a[aria-current="location"] .nav-icon { color:#17191a; }
+    .dock .theme-toggle, .dock .menu-link { width:48px; min-width:48px; min-height:48px; display:grid; place-items:center; padding:0; border:0; border-radius:50%; color:#f0f0ef; background:transparent; font:20px var(--font-sans); cursor:pointer; }
+    :root[data-theme="light"] .dock .theme-toggle, :root[data-theme="light"] .dock .menu-link { color:#252c2d; }
+    .footer-project { padding-top:38px; }
+    @media (max-width:760px) { .hero { padding:70px 18px 130px; } }
+    @media (max-width:650px) {
+      h1 { display:flex; flex-direction:column; gap:4px; font-size:clamp(65px,15vw,92px); white-space:normal; }
+      .eyebrow { max-width:370px; font-size:9px; letter-spacing:.18em; }
+      .hero-copy { font-size:17px; }
+      .dock { width:calc(100vw - 20px); justify-content:center; gap:1px; padding:5px; bottom:max(12px,env(safe-area-inset-bottom)); }
+      .dock a { min-width:0; flex:1; flex-direction:column; gap:2px; padding:5px 2px; font-size:9px; }
+      .dock .nav-icon { font-size:16px; }
+      .dock .theme-toggle, .dock .menu-link { width:38px; min-width:38px; min-height:44px; font-size:17px; }
+    }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
@@ -182,18 +220,14 @@
   <div class="preview-strip" role="status">Design preview · Separate from saqeralsaqer.sa · Not the live website</div>
   <header class="topbar">
     <a class="wordmark" href="#home" aria-label="Saqer AlSaqer, home"><span class="wordmark-mark" aria-hidden="true">S</span><span>Saqer AlSaqer</span></a>
-    <div class="top-meta"><span><i class="dot" aria-hidden="true"></i>Portfolio preview</span><span class="loc">&nbsp; / &nbsp; Jeddah, Saudi Arabia</span><button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light mode">Light mode</button></div>
+    <div class="top-meta"><span><i class="dot" aria-hidden="true"></i>Portfolio preview</span><span class="loc">&nbsp; / &nbsp; Jeddah, Saudi Arabia</span></div>
   </header>
   <main>
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <p class="eyebrow">PharmD &nbsp;·&nbsp; PMP® &nbsp;·&nbsp; Jeddah, Saudi Arabia</p>
+      <p class="eyebrow">PharmD &nbsp;·&nbsp; PMP® &nbsp;·&nbsp; Healthcare &amp; Business</p>
       <h1 id="hero-title"><span>Saqer</span> <span class="last">AlSaqer</span></h1>
-      <p class="hero-copy">A career shaped by pharmacy, healthcare commercial work, and digital marketing — with a focus on thoughtful communication and meaningful relationships.</p>
-      <div class="hero-actions">
-        <a class="button primary" href="#contact">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
-        <a class="button secondary" href="https://drive.google.com/file/d/15duuHi5yCQLx3Lce_U-V19NsAjvp59-O/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV <span class="arrow" aria-hidden="true">↗</span></a>
-      </div>
-      <div class="hero-foot"><span>Healthcare &nbsp;·&nbsp; Commercial &nbsp;·&nbsp; Digital</span><span>01 / 05</span></div>
+      <p class="hero-copy">Bridging Healthcare, Business &amp; Technology</p>
+
     </section>
     <section class="section" id="experience" aria-labelledby="experience-title">
       <div class="section-head"><p class="section-kicker">02 / Experience</p><h2 id="experience-title">A path across <em>healthcare & business.</em></h2></div>
@@ -286,11 +320,13 @@
   <div class="footer-project" id="projects" aria-labelledby="projects-title"><p class="project-kicker">Selected project</p><article class="project"><div><h3 id="projects-title">Cards SA Online</h3><p>A Saudi bank-card reference, built to make card information easier to browse.</p></div><a class="project-link" href="https://cards-sa.online/" target="_blank" rel="noopener noreferrer">Visit project <span aria-hidden="true">↗</span></a></article></div>
   <footer><span>© <span id="year">2026</span> Saqer AlSaqer</span><span>Design preview · Production site unchanged</span></footer>
   <nav class="dock" aria-label="Section navigation">
-    <a href="#home" aria-current="location"><span class="dock-n">01</span>Home</a>
-    <a href="#experience"><span class="dock-n">02</span>Experience</a>
-    <a href="#projects"><span class="dock-n">03</span>Projects</a>
-    <a href="#about"><span class="dock-n">04</span>About</a>
-    <a href="#contact"><span class="dock-n">05</span>Contact</a>
+    <a href="#home" aria-current="location"><span class="nav-icon" aria-hidden="true">⌂</span>Home</a>
+    <a href="#experience"><span class="nav-icon" aria-hidden="true">▣</span>Experience</a>
+    <a href="#projects"><span class="nav-icon" aria-hidden="true">▤</span>Projects</a>
+    <a href="#about"><span class="nav-icon" aria-hidden="true">♙</span>About</a>
+    <a href="#contact"><span class="nav-icon" aria-hidden="true">✉</span>Contact</a>
+    <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light mode" title="Switch theme">☼</button>
+    <a class="menu-link" href="#contact" aria-label="More contact options">☰</a>
   </nav>
   <script>
     (() => {
@@ -300,7 +336,7 @@
       const toggle = document.getElementById('theme-toggle');
       const savedTheme = localStorage.getItem('sq-theme');
       if (savedTheme === 'light' || savedTheme === 'dark') root.dataset.theme = savedTheme;
-      const updateThemeLabel = () => { const light = root.dataset.theme === 'light'; toggle.textContent = light ? 'Dark mode' : 'Light mode'; toggle.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode'); };
+      const updateThemeLabel = () => { const light = root.dataset.theme === 'light'; toggle.textContent = light ? '☾' : '☼'; toggle.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode'); toggle.title = light ? 'Switch to dark mode' : 'Switch to light mode'; };
       updateThemeLabel();
       toggle.addEventListener('click', () => { root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light'; localStorage.setItem('sq-theme', root.dataset.theme); updateThemeLabel(); });
       const links = [...document.querySelectorAll('.dock a')];
